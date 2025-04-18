@@ -179,7 +179,7 @@
     </ul>
   </details>
   </details>
-***
+--- 
 - <details>
   <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki/Discovery">Discovery</a></summary>
 
@@ -216,13 +216,10 @@
    - [participant](https://github.com/OpenHMSHub/Documentation/wiki/Entity-Relationship-Diagrams#participant)
    - [shelter](https://github.com/OpenHMSHub/Documentation/wiki/Entity-Relationship-Diagrams#shelter)
    - [staff](https://github.com/OpenHMSHub/Documentation/wiki/Entity-Relationship-Diagrams#staff)
-
   </details>
 
 - [User Roles and Permissions](https://github.com/OpenHMSHub/Documentation/wiki/User-Roles-and-Permissions)
-
 </details>
-
 </details>
 
 --- 
